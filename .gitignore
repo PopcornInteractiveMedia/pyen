@@ -2,3 +2,5 @@
 pyen.egg-info
 .DS_Store
 *.py[cod]
+config.bat
+node_modules
